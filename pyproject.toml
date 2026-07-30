@@ -1,0 +1,11 @@
+[project]
+name = "wordfreq-cli"
+version = "0.1.0"
+description = "Count word frequencies in text files and print the top N."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Moritz W." }]
+
+[project.scripts]
+wordfreq = "wordfreq.cli:main"
